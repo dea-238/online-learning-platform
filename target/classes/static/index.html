@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dea's Learning Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container nav-flex">
+            <div class="logo">Dea's Learning Hub</div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="courses.html">Courses</a>
+                <a href="my-courses.html">My Courses</a>
+                <a href="admin.html" id="adminLink" style="display:none;">Admin</a>
+                <button id="loginBtn" class="login-btn">Login</button>
+                <button id="logoutBtn" class="logout-btn" style="display:none;">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1>Learn <span class="highlight">differently</span></h1>
+                    <p>Hand-crafted courses. Real skills. No fluff. Built for people who actually want to learn.</p>
+                    <div class="hero-buttons">
+                        <a href="courses.html" class="btn-primary">Start learning</a>
+                        <button id="heroLoginBtn" class="btn-outline">Sign in</button>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div><span class="stat-number">6+</span><span class="stat-label">courses</span></div>
+                    <div><span class="stat-number">40+</span><span class="stat-label">lessons</span></div>
+                    <div><span class="stat-number">free</span><span class="stat-label">forever</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-section">
+            <div class="container">
+                <h2 class="section-title">Featured courses</h2>
+                <div id="featuredGrid" class="courses-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container"><p>Dea's Learning Hub · learn at your own pace</p></div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">×</span>
+            <h3>Sign in</h3>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" value="student@learn.com">
+                <input type="password" id="loginPassword" placeholder="Password" value="password">
+                <button type="submit" class="btn-primary">Continue</button>
+                <p class="demo-note">Demo: student@learn.com / password</p>
+                <p class="demo-note">Admin: admin@learn.com / admin123</p>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

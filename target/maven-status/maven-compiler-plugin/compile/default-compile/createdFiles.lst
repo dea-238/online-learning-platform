@@ -1,0 +1,8 @@
+com\learning\model\Course.class
+com\learning\LearningPlatformApplication.class
+com\learning\model\Lesson.class
+com\learning\controller\UserController$LoginRequest.class
+com\learning\service\CourseService.class
+com\learning\controller\UserController$RegisterRequest.class
+com\learning\controller\UserController.class
+com\learning\controller\CourseController.class
